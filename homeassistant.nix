@@ -498,7 +498,7 @@ let
       {
         platform = "derivative";
         name = "humidity_derivative";
-        source = "sensor.cve_silent_hum";
+        source = "sensor.cve_silent_humidity";
         round = 0;
         unit_time = "min";
         time_window = "00:05:00";
