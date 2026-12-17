@@ -261,7 +261,7 @@ in
     };
     # Cloudflared
     cloudflared = {
-      image = "docker.io/cloudflare/cloudflared:2026.12.0";
+      image = "docker.io/cloudflare/cloudflared:2026.12.1";
       autoStart = true;
       podman = {
         user = hassUser;
