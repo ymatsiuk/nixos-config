@@ -853,7 +853,7 @@ in
         environment = {
           TZ = "Europe/Amsterdam";
         };
-        image = "ghcr.io/home-assistant/home-assistant:2026.12.2";
+        image = "ghcr.io/home-assistant/home-assistant:2026.12.4";
         extraOptions = [
           "--device=/dev/ttyUSB0"
           "--privileged"

@@ -196,7 +196,7 @@ in
         "mosquitto"
         "postgresql"
       ];
-      image = "ghcr.io/home-assistant/home-assistant:2026.12.2";
+      image = "ghcr.io/home-assistant/home-assistant:2026.12.4";
       podman = {
         sdnotify = "healthy";
         user = hassUser;
@@ -261,7 +261,7 @@ in
     };
     # Cloudflared
     cloudflared = {
-      image = "docker.io/cloudflare/cloudflared:2026.12.1";
+      image = "docker.io/cloudflare/cloudflared:2026.12.2";
       autoStart = true;
       podman = {
         user = hassUser;
